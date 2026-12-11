@@ -4,465 +4,476 @@
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876927.89492,
+         "finish" : 1796941069.8532,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1796876639.43542,
-         "version" : "0.19"
+         "start" : 1796940836.01909,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876639.55084,
+         "finish" : 1796940836.16478,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1796876639.5507,
-         "version" : "0.19"
+         "start" : 1796940836.16465,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876640.02835,
+         "finish" : 1796940836.74653,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/10-compile.t",
-         "start" : 1796876639.74063,
-         "version" : "0.19"
+         "start" : 1796940836.4001,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876640.45419,
+         "finish" : 1796940837.27537,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/20-new.t",
-         "start" : 1796876640.39046,
-         "version" : "0.19"
+         "start" : 1796940837.19986,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876641.19805,
+         "finish" : 1796940838.22875,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/30-basics.t",
-         "start" : 1796876641.00769,
-         "version" : "0.19"
+         "start" : 1796940837.98672,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876641.90329,
+         "finish" : 1796940839.15054,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/40-layers.t",
-         "start" : 1796876641.7631,
-         "version" : "0.19"
+         "start" : 1796940838.96803,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876642.62466,
+         "finish" : 1796940840.07149,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/circle_marker.t",
-         "start" : 1796876642.47494,
-         "version" : "0.19"
+         "start" : 1796940839.88291,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876643.01616,
+         "finish" : 1796940840.59414,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/comment-spelling.t",
-         "start" : 1796876643.01586,
-         "version" : "0.19"
+         "start" : 1796940840.59385,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876643.20818,
+         "finish" : 1796940840.83196,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/cover.t",
-         "start" : 1796876643.20788,
-         "version" : "0.19"
+         "start" : 1796940840.83165,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876643.95165,
+         "finish" : 1796940841.75626,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/edge_cases.t",
-         "start" : 1796876643.57384,
-         "version" : "0.19"
+         "start" : 1796940841.28789,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876644.44091,
+         "finish" : 1796940842.41747,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/eof.t",
-         "start" : 1796876644.4406,
-         "version" : "0.19"
+         "start" : 1796940842.41719,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876644.63251,
+         "finish" : 1796940842.65353,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/eol.t",
-         "start" : 1796876644.63221,
-         "version" : "0.19"
+         "start" : 1796940842.65324,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876645.15291,
+         "finish" : 1796940843.288,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/extended_tests.t",
-         "start" : 1796876644.99581,
-         "version" : "0.19"
+         "start" : 1796940843.10262,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876646.16734,
+         "finish" : 1796940844.58828,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/function.t",
-         "start" : 1796876645.7402,
-         "version" : "0.19"
+         "start" : 1796940844.04948,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876917.14254,
+         "finish" : 1796941055.66818,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/fuzz.t",
-         "start" : 1796876646.80017,
-         "version" : "0.19"
+         "start" : 1796940845.45305,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876650.67916,
+         "finish" : 1796940852.21619,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator",
-         "start" : 1796876647.02003,
-         "version" : "0.19"
+         "start" : 1796940845.73028,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876650.63718,
+         "finish" : 1796940852.16565,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/prove",
-         "start" : 1796876647.1953,
-         "version" : "0.19"
+         "start" : 1796940845.95018,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876650.12861,
+         "finish" : 1796940851.24674,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
-         "run" : "/tmp/mmNpBQg1Ia",
-         "start" : 1796876647.57918,
-         "version" : "0.19"
+         "run" : "/tmp/ufTu7gq2Cn",
+         "start" : 1796940846.42368,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876917.06025,
+         "finish" : 1796941055.54531,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator",
-         "start" : 1796876650.97213,
-         "version" : "0.19"
+         "start" : 1796940852.62082,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876917.01256,
+         "finish" : 1796941055.49101,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "/opt/hostedtoolcache/perl/5.40.5/x64/bin/prove",
-         "start" : 1796876651.14594,
-         "version" : "0.19"
+         "start" : 1796940852.84389,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876916.19672,
+         "finish" : 1796941054.09749,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
-         "run" : "/tmp/841NvEWXeK",
-         "start" : 1796876651.51842,
-         "version" : "0.19"
+         "run" : "/tmp/snhe754wA5",
+         "start" : 1796940853.31119,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876917.76723,
+         "finish" : 1796941056.47215,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/integration.t",
-         "start" : 1796876917.52838,
-         "version" : "0.19"
+         "start" : 1796941056.15381,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876918.46519,
+         "finish" : 1796941057.40811,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/layer-bands.t",
-         "start" : 1796876918.36988,
-         "version" : "0.19"
+         "start" : 1796941057.29657,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876919.1403,
+         "finish" : 1796941058.27201,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/layer-control.t",
-         "start" : 1796876919.00764,
-         "version" : "0.19"
+         "start" : 1796941058.11108,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876919.79755,
+         "finish" : 1796941059.11129,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/layer-key.t",
-         "start" : 1796876919.70259,
-         "version" : "0.19"
+         "start" : 1796941058.9968,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876920.42662,
+         "finish" : 1796941059.91315,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/legend-layer.t",
-         "start" : 1796876920.34151,
-         "version" : "0.19"
+         "start" : 1796941059.80648,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876921.09559,
+         "finish" : 1796941060.77863,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/legend.t",
-         "start" : 1796876920.96295,
-         "version" : "0.19"
+         "start" : 1796941060.61355,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876922.71465,
+         "finish" : 1796941062.57075,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/limiting.t",
-         "start" : 1796876921.65858,
-         "version" : "0.19"
+         "start" : 1796941061.50233,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876923.33771,
+         "finish" : 1796941063.36441,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/locales.t",
-         "start" : 1796876923.24257,
-         "version" : "0.19"
+         "start" : 1796941063.25552,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876923.95337,
+         "finish" : 1796941064.14974,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/mock.t",
-         "start" : 1796876923.8882,
-         "version" : "0.19"
+         "start" : 1796941064.06992,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876924.56769,
+         "finish" : 1796941064.94627,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/nonce.t",
-         "start" : 1796876924.49002,
-         "version" : "0.19"
+         "start" : 1796941064.84593,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876925.2737,
+         "finish" : 1796941065.72479,
+         "name" : "HTML-OSM",
+         "perl" : "5.40.5",
+         "run" : "t/one-world.t",
+         "start" : 1796941065.64902,
+         "version" : "0.20"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
+         "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
+         "finish" : 1796941066.58746,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/options.t",
-         "start" : 1796876925.13189,
-         "version" : "0.19"
+         "start" : 1796941066.417,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876925.66751,
+         "finish" : 1796941067.09082,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/pod-cm.t",
-         "start" : 1796876925.66712,
-         "version" : "0.19"
+         "start" : 1796941067.09062,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876925.8599,
+         "finish" : 1796941067.32698,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/pod-coverage.t",
-         "start" : 1796876925.8596,
-         "version" : "0.19"
+         "start" : 1796941067.32668,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876926.05384,
+         "finish" : 1796941067.56736,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/pod-snippets.t",
-         "start" : 1796876926.05354,
-         "version" : "0.19"
+         "start" : 1796941067.56714,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876926.24761,
+         "finish" : 1796941067.80561,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/pod-synopsis.t",
-         "start" : 1796876926.24731,
-         "version" : "0.19"
+         "start" : 1796941067.80533,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876926.44008,
+         "finish" : 1796941068.04403,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/pod.t",
-         "start" : 1796876926.43979,
-         "version" : "0.19"
+         "start" : 1796941068.04382,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876927.32752,
+         "finish" : 1796941069.09502,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/unit.t",
-         "start" : 1796876926.80441,
-         "version" : "0.19"
+         "start" : 1796941068.49192,
+         "version" : "0.20"
       },
       {
          "OS" : "linux",
          "abstract" : "Generate an interactive OpenStreetMap with Leaflet.js",
          "dir" : "/home/runner/work/HTML-OSM/HTML-OSM",
-         "finish" : 1796876927.85546,
+         "finish" : 1796941069.80467,
          "name" : "HTML-OSM",
          "perl" : "5.40.5",
          "run" : "t/vars.t",
-         "start" : 1796876927.85516,
-         "version" : "0.19"
+         "start" : 1796941069.80439,
+         "version" : "0.20"
       }
    ],
    "summary" : {
       "/opt/hostedtoolcache/perl/5.40.5/x64/bin/fuzz-harness-generator" : {
          "branch" : {
-            "covered" : 11,
-            "error" : 69,
-            "percentage" : 13.75,
-            "total" : 80,
+            "covered" : 14,
+            "error" : 76,
+            "percentage" : 15.5555555555556,
+            "total" : 90,
             "uncoverable" : 0
          },
          "condition" : {
             "covered" : 5,
-            "error" : 25,
-            "percentage" : 16.6666666666667,
-            "total" : 30,
+            "error" : 30,
+            "percentage" : 14.2857142857143,
+            "total" : 35,
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 52,
-            "error" : 120,
-            "percentage" : 30.2325581395349,
-            "total" : 172
+            "covered" : 66,
+            "error" : 136,
+            "percentage" : 32.6732673267327,
+            "total" : 202
          },
          "subroutine" : {
-            "covered" : 9,
-            "error" : 4,
-            "percentage" : 69.2307692307692,
-            "total" : 13
+            "covered" : 13,
+            "error" : 5,
+            "percentage" : 72.2222222222222,
+            "total" : 18
          },
          "total" : {
-            "covered" : 77,
-            "error" : 218,
-            "percentage" : 26.1016949152542,
-            "total" : 295,
+            "covered" : 98,
+            "error" : 247,
+            "percentage" : 28.4057971014493,
+            "total" : 345,
             "uncoverable" : 0
          }
       },
@@ -492,108 +503,108 @@
             "uncoverable" : 0
          }
       },
-      "/tmp/841NvEWXeK" : {
+      "/tmp/snhe754wA5" : {
          "branch" : {
-            "covered" : 182,
-            "error" : 564,
-            "percentage" : 24.3967828418231,
-            "total" : 746,
+            "covered" : 249,
+            "error" : 871,
+            "percentage" : 22.2321428571429,
+            "total" : 1120,
             "uncoverable" : 0
          },
          "condition" : {
-            "covered" : 77,
-            "error" : 240,
-            "percentage" : 24.2902208201893,
-            "total" : 317,
+            "covered" : 144,
+            "error" : 550,
+            "percentage" : 20.7492795389049,
+            "total" : 694,
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 448,
-            "error" : 759,
-            "percentage" : 37.1168185584093,
-            "total" : 1207
+            "covered" : 631,
+            "error" : 1030,
+            "percentage" : 37.9891631547261,
+            "total" : 1661
          },
          "subroutine" : {
-            "covered" : 39,
-            "error" : 21,
-            "percentage" : 65,
-            "total" : 60
+            "covered" : 63,
+            "error" : 47,
+            "percentage" : 57.2727272727273,
+            "total" : 110
          },
          "total" : {
-            "covered" : 746,
-            "error" : 1584,
-            "percentage" : 32.0171673819742,
-            "total" : 2330,
+            "covered" : 1087,
+            "error" : 2498,
+            "percentage" : 30.3207810320781,
+            "total" : 3585,
             "uncoverable" : 0
          }
       },
-      "/tmp/mmNpBQg1Ia" : {
+      "/tmp/ufTu7gq2Cn" : {
          "branch" : {
-            "covered" : 100,
-            "error" : 646,
-            "percentage" : 13.4048257372654,
-            "total" : 746,
+            "covered" : 157,
+            "error" : 963,
+            "percentage" : 14.0178571428571,
+            "total" : 1120,
             "uncoverable" : 0
          },
          "condition" : {
-            "covered" : 58,
-            "error" : 259,
-            "percentage" : 18.2965299684543,
-            "total" : 317,
+            "covered" : 112,
+            "error" : 582,
+            "percentage" : 16.1383285302594,
+            "total" : 694,
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 308,
-            "error" : 900,
-            "percentage" : 25.4966887417219,
-            "total" : 1208
+            "covered" : 487,
+            "error" : 1175,
+            "percentage" : 29.3020457280385,
+            "total" : 1662
          },
          "subroutine" : {
-            "covered" : 30,
-            "error" : 30,
-            "percentage" : 50,
-            "total" : 60
+            "covered" : 51,
+            "error" : 59,
+            "percentage" : 46.3636363636364,
+            "total" : 110
          },
          "total" : {
-            "covered" : 496,
-            "error" : 1835,
-            "percentage" : 21.2784212784213,
-            "total" : 2331,
+            "covered" : 807,
+            "error" : 2779,
+            "percentage" : 22.5041829336308,
+            "total" : 3586,
             "uncoverable" : 0
          }
       },
       "Total" : {
          "branch" : {
-            "covered" : 628,
-            "error" : 1294,
-            "percentage" : 32.6742976066597,
-            "total" : 1922,
+            "covered" : 755,
+            "error" : 1925,
+            "percentage" : 28.1716417910448,
+            "total" : 2680,
             "uncoverable" : 0
          },
          "condition" : {
-            "covered" : 392,
-            "error" : 586,
-            "percentage" : 40.081799591002,
-            "total" : 978,
+            "covered" : 513,
+            "error" : 1224,
+            "percentage" : 29.5336787564767,
+            "total" : 1737,
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 1435,
-            "error" : 1782,
-            "percentage" : 44.6067764998446,
-            "total" : 3217
+            "covered" : 1813,
+            "error" : 2344,
+            "percentage" : 43.6131825835939,
+            "total" : 4157
          },
          "subroutine" : {
-            "covered" : 127,
-            "error" : 55,
-            "percentage" : 69.7802197802198,
-            "total" : 182
+            "covered" : 177,
+            "error" : 111,
+            "percentage" : 61.4583333333333,
+            "total" : 288
          },
          "total" : {
-            "covered" : 2582,
-            "error" : 3717,
-            "percentage" : 40.9906334338784,
-            "total" : 6299,
+            "covered" : 3258,
+            "error" : 5604,
+            "percentage" : 36.7637102234259,
+            "total" : 8862,
             "uncoverable" : 0
          }
       },
@@ -613,21 +624,21 @@
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 613,
+            "covered" : 615,
             "error" : 3,
-            "percentage" : 99.512987012987,
-            "total" : 616
+            "percentage" : 99.5145631067961,
+            "total" : 618
          },
          "subroutine" : {
-            "covered" : 45,
+            "covered" : 46,
             "percentage" : 100,
-            "total" : 45
+            "total" : 46
          },
          "total" : {
-            "covered" : 1243,
+            "covered" : 1246,
             "error" : 78,
-            "percentage" : 94.0953822861469,
-            "total" : 1321,
+            "percentage" : 94.1087613293051,
+            "total" : 1324,
             "uncoverable" : 0
          }
       }
